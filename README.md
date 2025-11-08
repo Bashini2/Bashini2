@@ -61,7 +61,7 @@ Built a fully serverless resume website. Implemented backend hit counter using D
 
 ---
 
-## 📫 Contact: 9840882714
+## 📫 Contact
 - **LinkedIn:** www.linkedin.com/in/bashini201004
 - **Email:** martinstellamary4@gmail.com
 
